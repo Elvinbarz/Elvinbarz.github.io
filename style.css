@@ -1,0 +1,460 @@
+
+/* =========================
+   GLOBAL SETTINGS
+========================= */
+
+:root {
+    --primary: #142b49;
+    --secondary: #2563a6;
+    --background: #f7f9fc;
+    --white: #ffffff;
+    --text: #263445;
+    --muted: #64748b;
+    --border: #e2e8f0;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--background);
+    color: var(--text);
+    line-height: 1.7;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* =========================
+   NAVIGATION
+========================= */
+
+header {
+    background: var(--white);
+    border-bottom: 1px solid var(--border);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    max-width: 1150px;
+    margin: auto;
+    padding: 18px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: var(--primary);
+    letter-spacing: 2px;
+}
+
+.logo span {
+    color: var(--secondary);
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-links a {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--muted);
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--secondary);
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero {
+    max-width: 1150px;
+    margin: auto;
+    min-height: 580px;
+    padding: 120px 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.intro {
+    color: var(--secondary);
+    font-weight: bold;
+    letter-spacing: 4px;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: clamp(36px, 6vw, 64px);
+    color: var(--primary);
+    line-height: 1.2;
+    margin-bottom: 12px;
+}
+
+.hero h2 {
+    font-size: 26px;
+    color: var(--secondary);
+    margin-bottom: 20px;
+}
+
+.hero-description {
+    max-width: 620px;
+    color: var(--muted);
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: var(--primary);
+    color: var(--white);
+    padding: 13px 25px;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: var(--secondary);
+    transform: translateY(-2px);
+}
+
+/* =========================
+   GENERAL SECTIONS
+========================= */
+
+.section {
+    max-width: 1150px;
+    margin: auto;
+    padding: 85px 24px;
+}
+
+.section h2 {
+    color: var(--primary);
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+.section p {
+    max-width: 800px;
+    color: var(--muted);
+}
+
+/* =========================
+   SKILLS
+========================= */
+
+#skills ul,
+#certifications ul {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 15px;
+}
+
+#skills li,
+#certifications li {
+    background: var(--white);
+    padding: 18px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+/* =========================
+   PROJECTS
+========================= */
+
+#projects h3 {
+    color: var(--secondary);
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    background: var(--primary);
+    color: var(--white);
+    text-align: center;
+    padding: 25px;
+    font-size: 14px;
+}
+
+/* =========================
+   MOBILE RESPONSIVENESS
+========================= */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px 18px;
+    }
+
+    .hero {
+        min-height: 480px;
+        padding: 80px 24px;
+    }
+
+    .hero h2 {
+        font-size: 21px;
+    }
+
+    .section {
+        padding: 60px 24px;
+    }
+}
+
+/* =========================
+   ENHANCED PORTFOLIO CARDS
+========================= */
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 18px;
+}
+
+.skill-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 22px;
+    font-weight: 600;
+    color: var(--primary);
+    transition: 0.3s ease;
+}
+
+.skill-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--secondary);
+}
+
+.content-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 28px;
+    margin-bottom: 20px;
+    transition: 0.3s ease;
+}
+
+.content-card:hover {
+    border-color: #b8cce2;
+    box-shadow: 0 8px 24px rgba(20, 43, 73, 0.06);
+}
+
+.content-card h3 {
+    color: var(--primary);
+    font-size: 21px;
+    margin-bottom: 8px;
+}
+
+.organization {
+    color: var(--secondary);
+    font-weight: 600;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.content-card ul {
+    padding-left: 22px;
+    color: var(--muted);
+    margin-top: 12px;
+}
+
+.content-card li {
+    margin-bottom: 8px;
+}
+
+.project-label {
+    font-size: 12px;
+    color: var(--secondary);
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+/* SECTION SPACING */
+
+.section:nth-child(even) {
+    background: transparent;
+}
+
+/* MOBILE ADJUSTMENTS */
+
+@media (max-width: 768px) {
+    .content-card {
+        padding: 22px;
+    }
+
+    .skill-card {
+        padding: 18px;
+    }
+}
+
+/* =========================
+   PROFILE AND HERO LAYOUT
+========================= */
+
+.hero {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.profile-container {
+    flex: 0 0 300px;
+    width: 300px;
+    height: 350px;
+    border-radius: 16px;
+    overflow: hidden;
+    background: #e2e8f0;
+    border: 5px solid var(--white);
+    box-shadow: 0 10px 35px rgba(20, 43, 73, 0.12);
+}
+
+.profile-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.btn-outline {
+    background: transparent;
+    color: var(--primary);
+    border: 1px solid var(--primary);
+}
+
+.btn-outline:hover {
+    color: var(--white);
+}
+
+@media (max-width: 768px) {
+    .hero {
+        flex-direction: column-reverse;
+        align-items: flex-start;
+        padding-top: 60px;
+    }
+
+    .profile-container {
+        width: 220px;
+        height: 250px;
+        flex-basis: 250px;
+        align-self: center;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+.certificate-link {
+    display: inline-block;
+    margin-top: 15px;
+    color: var(--secondary);
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.certificate-link:hover {
+    text-decoration: underline;
+}
+
+/* =========================
+   MOBILE NAVIGATION
+========================= */
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 8px;
+}
+
+.menu-toggle span {
+    display: block;
+    width: 25px;
+    height: 3px;
+    background: var(--primary);
+    margin: 5px;
+    border-radius: 3px;
+    transition: 0.3s;
+}
+
+.nav-links a.active {
+    color: var(--secondary);
+}
+
+@media (max-width: 768px) {
+
+    .navbar {
+        position: relative;
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: var(--white);
+        padding: 20px 24px;
+        border-top: 1px solid var(--border);
+        box-shadow: 0 8px 15px rgba(0,0,0,0.05);
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .nav-links.show {
+        display: flex;
+    }
+}
