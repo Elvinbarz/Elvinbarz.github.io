@@ -6,25 +6,43 @@
 const menuToggle = document.getElementById("menu-toggle");
 const navLinks = document.getElementById("nav-links");
 
+const closeMenu = () => {
+    navLinks.classList.remove("show");
+    menuToggle.setAttribute("aria-expanded", "false");
+};
+
 menuToggle.addEventListener("click", () => {
+    const isOpen = !navLinks.classList.contains("show");
 
-    const isOpen = navLinks.classList.toggle("show");
-
-    menuToggle.setAttribute("aria-expanded", isOpen);
-
+    navLinks.classList.toggle("show", isOpen);
+    menuToggle.setAttribute("aria-expanded", String(isOpen));
 });
 
-// Close menu after clicking a navigation link
-
 document.querySelectorAll(".nav-links a").forEach(link => {
+    link.addEventListener("click", closeMenu);
+});
 
-    link.addEventListener("click", () => {
+document.addEventListener("keydown", event => {
+    if (event.key === "Escape" && navLinks.classList.contains("show")) {
+        closeMenu();
+        menuToggle.focus();
+    }
+});
 
-        navLinks.classList.remove("show");
-        menuToggle.setAttribute("aria-expanded", "false");
+document.addEventListener("click", event => {
+    if (
+        navLinks.classList.contains("show") &&
+        !navLinks.contains(event.target) &&
+        !menuToggle.contains(event.target)
+    ) {
+        closeMenu();
+    }
+});
 
-    });
-
+window.addEventListener("resize", () => {
+    if (window.innerWidth > 768) {
+        closeMenu();
+    }
 });
 
 
@@ -33,9 +51,10 @@ document.querySelectorAll(".nav-links a").forEach(link => {
 // =========================
 
 const currentYear = new Date().getFullYear();
+const copyright = document.querySelector("footer p");
 
-document.querySelector("footer p").innerHTML =
-    `&copy; ${currentYear} Mark Elvin N. Bardon. All rights reserved.`;
+copyright.textContent =
+    `\u00a9 ${currentYear} Mark Elvin N. Bardon. All rights reserved.`;
 
 
 // =========================
@@ -44,33 +63,39 @@ document.querySelector("footer p").innerHTML =
 
 const sections = document.querySelectorAll("main section");
 const navigationLinks = document.querySelectorAll(".nav-links a");
+let scrollUpdatePending = false;
 
-window.addEventListener("scroll", () => {
-
-    let currentSection = "";
+const updateActiveNavigation = () => {
+    const marker = 160;
+    let currentSection = sections[0]?.id || "";
 
     sections.forEach(section => {
-
-        const sectionTop = section.offsetTop - 150;
-        const sectionHeight = section.offsetHeight;
-
-        if (
-            window.scrollY >= sectionTop &&
-            window.scrollY < sectionTop + sectionHeight
-        ) {
-            currentSection = section.getAttribute("id");
+        if (section.getBoundingClientRect().top <= marker) {
+            currentSection = section.id;
         }
-
     });
 
     navigationLinks.forEach(link => {
+        const isActive =
+            link.getAttribute("href") === `#${currentSection}`;
 
-        link.classList.remove("active");
+        link.classList.toggle("active", isActive);
 
-        if (link.getAttribute("href") === `#${currentSection}`) {
-            link.classList.add("active");
+        if (isActive) {
+            link.setAttribute("aria-current", "location");
+        } else {
+            link.removeAttribute("aria-current");
         }
-
     });
 
+    scrollUpdatePending = false;
+};
+
+window.addEventListener("scroll", () => {
+    if (!scrollUpdatePending) {
+        window.requestAnimationFrame(updateActiveNavigation);
+        scrollUpdatePending = true;
+    }
 });
+
+updateActiveNavigation();

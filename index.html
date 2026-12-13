@@ -14,38 +14,40 @@
 
 <body>
 
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
     <!-- NAVIGATION -->
     <header>
         
-    <nav class="navbar">
+<nav class="navbar">
 
-        <a href="#home" class="logo">ELVIN<span>.</span></a>
+    <a href="#home" class="logo">ELVIN<span>.</span></a>
 
-        <button class="menu-toggle"
-                id="menu-toggle"
-                aria-label="Toggle navigation"
-                aria-expanded="false"
-                aria-controls="nav-links">
-            <span></span>
-            <span></span>
-            <span></span>
-        </button>
+    <button class="menu-toggle"
+            id="menu-toggle"
+            aria-label="Toggle navigation"
+            aria-expanded="false"
+            aria-controls="nav-links">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
 
-        <ul class="nav-links" id="nav-links">
-            <li><a href="#home">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#experience">Experience</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#certifications">Certifications</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
+    <ul class="nav-links" id="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
 
-    </nav>
+</nav>
 
     </header>
 
-    <main>
+    <main id="main-content" tabindex="-1">
 
         
     <!-- HERO -->
@@ -69,7 +71,8 @@
 
                 <a href="assets/resume.pdf"
                 class="btn btn-outline"
-                target="_blank">
+                target="_blank"
+                rel="noopener noreferrer">
                     View My Resume
                 </a>
             </div>
@@ -84,6 +87,35 @@
 
     </section>
 
+        <!-- ABOUT -->
+        <section id="about" class="section">
+            <h2>About Me</h2>
+
+            <div class="content-card about-card">
+                <p>
+                    I am Mark Elvin N. Bardon, a Bachelor of Science in
+                    Information Technology graduate from Negros Oriental State
+                    University - Bayawan-Sta. Catalina Campus.
+                </p>
+
+                <p>
+                    I am building a career in IT support, with interests in
+                    technical troubleshooting, computer systems, software
+                    configuration, and reliable technical assistance. My
+                    internship experience also strengthened my ability to
+                    organize records, prepare documentation, and support daily
+                    administrative operations.
+                </p>
+
+                <p>
+                    Through my academic project, technical training, and
+                    student leadership activities, I have developed a
+                    practical approach to teamwork, communication, documentation,
+                    and system testing. I am motivated to continue learning and
+                    contribute dependable support in an entry-level IT role.
+                </p>
+            </div>
+        </section>
 
         <!-- SKILLS -->
         <section id="skills" class="section">
@@ -183,7 +215,8 @@
                 <h3>TESDA Computer Systems Servicing NC II</h3>
                 <p class="organization">Southern Tech College Bayawan | 2026</p>
                 <p>Competent</p>
-                <a href="https://drive.google.com/file/d/1IAL9SLe021vYPrRILeUohXPW1SPIZd0h/view?usp=drive_linkS"
+                <p class="certificate-request">Click the link bellow.</p>
+                <a href="https://drive.google.com/file/d/1IAL9SLe021vYPrRILeUohXPW1SPIZd0h/view?usp=drive_link"
                     class="certificate-link"
                     target="_blank"
                     rel="noopener noreferrer">
@@ -194,6 +227,12 @@
             <div class="content-card">
                 <h3>EF SET English Certificate – C2 Proficient</h3>
                 <p class="organization">EF Standard English Test</p>
+                <a href="https://cert.efset.org/uqGjt4"
+                    class="certificate-link"
+                    target="_blank"
+                    rel="noopener noreferrer">
+        View Certificate →
+    </a>
             </div>
 
             <div class="content-card">
@@ -221,10 +260,8 @@
                 technology roles. Feel free to reach out.
             </p>
 
-            <p>Email: markelvinbardon@gmail.com</p>
+            <p>Email: <a class="contact-link" href="mailto:markelvinbardon@gmail.com">markelvinbardon@gmail.com</a></p>
             <p>Location: Negros Oriental, Philippines</p>
-
-            <!-- Add LinkedIn profile link here later -->
         </section>
 
     </main>
