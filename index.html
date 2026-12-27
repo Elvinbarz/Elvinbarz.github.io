@@ -1,285 +1,311 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+    <meta name="theme-color" content="#0b1f33">
     <title>Mark Elvin N. Bardon | IT Support Professional</title>
-
-    <meta name="description" content="Explore the professional portfolio of Mark Elvin N. Bardon, a BSIT graduate and IT Support Professional.">
-
+    <meta name="description" content="Portfolio of Mark Elvin N. Bardon, an entry-level IT Support Professional with experience in technical support, system maintenance, documentation, and student leadership.">
+    <meta property="og:title" content="Mark Elvin N. Bardon | IT Support Professional">
+    <meta property="og:description" content="BSIT graduate and IT Support Professional portfolio.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="assets/profile.jpg">
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-
     <a class="skip-link" href="#main-content">Skip to main content</a>
+    <div class="scroll-progress" aria-hidden="true">
+        <div class="scroll-progress-bar"></div>
+    </div>
 
-    <!-- NAVIGATION -->
-    <header>
-        
-<nav class="navbar">
+    <header class="site-header">
+        <nav class="navbar" aria-label="Primary navigation">
+            <a href="#home" class="logo" aria-label="Mark Elvin N. Bardon, home">
+                ELVIN<span>.</span>
+            </a>
 
-    <a href="#home" class="logo">ELVIN<span>.</span></a>
+            <button class="menu-toggle" id="menu-toggle" type="button"
+                    aria-label="Toggle navigation" aria-expanded="false"
+                    aria-controls="nav-links">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
 
-    <button class="menu-toggle"
-            id="menu-toggle"
-            aria-label="Toggle navigation"
-            aria-expanded="false"
-            aria-controls="nav-links">
-        <span></span>
-        <span></span>
-        <span></span>
-    </button>
-
-    <ul class="nav-links" id="nav-links">
-        <li><a href="#home">Home</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#experience">Experience</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#certifications">Certifications</a></li>
-        <li><a href="#contact">Contact</a></li>
-    </ul>
-
-</nav>
-
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#expertise">Expertise</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#leadership">Leadership</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#certifications">Credentials</a></li>
+                <li><a href="#contact" class="nav-contact">Contact</a></li>
+            </ul>
+        </nav>
     </header>
 
     <main id="main-content" tabindex="-1">
-
-        
-    <!-- HERO -->
-    <section id="home" class="hero">
-
-        <div class="hero-content">
-            <p class="intro">HELLO, I'M</p>
-
-            <h1>Mark Elvin N. Bardon</h1>
-
-            <h2>IT Support Professional</h2>
-
-            <p class="hero-description">
-                A Bachelor of Science in Information Technology graduate
-                passionate about technical support, computer systems,
-                troubleshooting, and continuous learning.
-            </p>
-
-            <div class="hero-buttons">
-                <a href="#projects" class="btn">Explore My Work</a>
-
-                <a href="assets/resume.pdf"
-                class="btn btn-outline"
-                target="_blank"
-                rel="noopener noreferrer">
-                    View My Resume
-                </a>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <p class="eyebrow">IT Support Professional</p>
+                <h1>Mark Elvin<br><span>N. Bardon</span></h1>
+                <p class="hero-description">
+                    BSIT graduate focused on reliable technical support,
+                    system maintenance, troubleshooting, and clear
+                    documentation.
+                </p>
+                <div class="hero-actions">
+                    <a href="#projects" class="button button-primary">Explore my work</a>
+                </div>
             </div>
-        </div>
 
-        <div class="profile-container">
-            <img
-                src="assets/profile.jpg"
-                alt="Professional portrait of Mark Elvin N. Bardon"
-                class="profile-image">
-        </div>
-
-    </section>
-
-        <!-- ABOUT -->
-        <section id="about" class="section">
-            <h2>About Me</h2>
-
-            <div class="content-card about-card">
-                <p>
-                    I am Mark Elvin N. Bardon, a Bachelor of Science in
-                    Information Technology graduate from Negros Oriental State
-                    University - Bayawan-Sta. Catalina Campus.
-                </p>
-
-                <p>
-                    I am building a career in IT support, with interests in
-                    technical troubleshooting, computer systems, software
-                    configuration, and reliable technical assistance. My
-                    internship experience also strengthened my ability to
-                    organize records, prepare documentation, and support daily
-                    administrative operations.
-                </p>
-
-                <p>
-                    Through my academic project, technical training, and
-                    student leadership activities, I have developed a
-                    practical approach to teamwork, communication, documentation,
-                    and system testing. I am motivated to continue learning and
-                    contribute dependable support in an entry-level IT role.
-                </p>
+            <div class="hero-visual" aria-label="Professional profile">
+                <div class="hero-image-wrap">
+                    <img src="assets/profile.jpg"
+                         alt="Mark Elvin N. Bardon"
+                         class="profile-image"
+                         width="640"
+                         height="800">
+                </div>
+                <div class="availability">
+                    <span class="availability-dot" aria-hidden="true"></span>
+                    Open to IT support opportunities
+                </div>
             </div>
         </section>
 
-        <!-- SKILLS -->
-        <section id="skills" class="section">
-            <h2>Technical Skills</h2>
-
-            <div class="skills-grid">
-                <div class="skill-card">Computer Hardware Troubleshooting</div>
-                <div class="skill-card">Computer Assembly and Disassembly</div>
-                <div class="skill-card">Software Installation and Configuration</div>
-                <div class="skill-card">Windows Operating Systems</div>
-                <div class="skill-card">Basic Network Troubleshooting</div>
-                <div class="skill-card">Computer System Maintenance</div>
-                <div class="skill-card">Technical Documentation</div>
-                <div class="skill-card">Microsoft Office Applications</div>
+        <section id="about" class="section section-tinted">
+            <div class="section-heading">
+                <p class="section-kicker">About me</p>
+                <h2>Reliable support starts with understanding people and systems.</h2>
+            </div>
+            <div class="about-layout">
+                <p class="about-lead">
+                    I am a Bachelor of Science in Information Technology graduate
+                    from Negros Oriental State University – Bayawan–Sta. Catalina Campus.
+                </p>
+                <div class="about-copy">
+                    <p>
+                        I am building a career in IT support, with experience in
+                        computer hardware, software installation, Windows systems,
+                        basic networking, records management, and technical documentation.
+                    </p>
+                    <p>
+                        My internship and academic work strengthened my ability to
+                        communicate clearly, organize information, test systems,
+                        and work responsibly as part of a team.
+                    </p>
+                </div>
             </div>
         </section>
 
-        <!-- EXPERIENCE -->
-        <section id="experience" class="section">
-            <h2>Professional Experience</h2>
-
-            <div class="content-card">
-                <h3>Administrative and IT Support Intern</h3>
-
-                <p class="organization">
-                    DCCCO Bayawan Branch | July – December 2025
-                </p>
-
-                <ul>
-                    <li>Completed approximately 800 hours of internship training.</li>
-                    <li>Assisted with data encoding and office documentation.</li>
-                    <li>Supported records management and file organization.</li>
-                    <li>Assisted with daily administrative operations.</li>
-                </ul>
+        <section id="expertise" class="section">
+            <div class="section-heading heading-row">
+                <div>
+                    <p class="section-kicker">Technical expertise</p>
+                    <h2>Hands-on IT capabilities</h2>
+                </div>
+                <p class="heading-note">Practical knowledge developed through training, coursework, and internship experience.</p>
             </div>
 
-            <div class="content-card">
-                <h3>Vice Governor</h3>
-
-                <p class="organization">
-                    College of Arts and Sciences Student Government,
-                    NORSU BSC | SY 2025–2026
-                </p>
-
-                <ul>
-                    <li>Coordinated with student government officers and students.</li>
-                    <li>Supported student activities and organizational initiatives.</li>
-                    <li>Participated in student representation and leadership activities.</li>
-                </ul>
+            <div class="expertise-grid">
+                <article class="expertise-card">
+                    <span class="card-number">01</span>
+                    <h3>Hardware Support</h3>
+                    <p>Computer assembly and disassembly, maintenance, and hardware troubleshooting.</p>
+                </article>
+                <article class="expertise-card">
+                    <span class="card-number">02</span>
+                    <h3>Systems &amp; Software</h3>
+                    <p>Windows operating systems, Windows Server 2019, software installation, and configuration.</p>
+                </article>
+                <article class="expertise-card">
+                    <span class="card-number">03</span>
+                    <h3>Networking</h3>
+                    <p>Foundational networking concepts and basic network troubleshooting.</p>
+                </article>
+                <article class="expertise-card">
+                    <span class="card-number">04</span>
+                    <h3>Documentation</h3>
+                    <p>Technical documentation, office documentation, records organization, and data encoding.</p>
+                </article>
             </div>
         </section>
 
-        <!-- PROJECTS -->
-        <section id="projects" class="section">
-            <h2>Featured Project</h2>
-
-            <div class="content-card">
-                <p class="project-label">CAPSTONE PROJECT</p>
-
-                <h3>
-                    Web-Based Monitoring System for Student Behavior
-                </h3>
-
-                <p class="organization">Nagbalaye High School | 2026</p>
-
-                <p>
-                    A web-based system designed to support the monitoring
-                    and documentation of student behavior and disciplinary
-                    records.
-                </p>
-
-                <p>
-                    <strong>Role:</strong> Project Manager
-                </p>
-
-                <p>
-                    <strong>Team:</strong> Six-member development team
-                </p>
-
-                <p>
-                    <strong>Responsibilities:</strong> Project planning,
-                    team coordination, documentation, requirements
-                    management, and system testing.
-                </p>
-
-                <p>
-                    <strong>Status:</strong> Deployed April 2026
-                </p>
+        <section id="experience" class="section section-tinted">
+            <div class="section-heading">
+                <p class="section-kicker">Professional experience</p>
+                <h2>Applied experience in administrative and IT support</h2>
             </div>
+
+            <article class="timeline-card">
+                <div class="timeline-meta">
+                    <p class="timeline-date">July – December 2025</p>
+                    <p class="timeline-location">Bayawan Branch</p>
+                </div>
+                <div class="timeline-body">
+                    <h3>Administrative and IT Support Intern</h3>
+                    <p class="timeline-company">DCCCO Bayawan Branch</p>
+                    <ul class="detail-list">
+                        <li>Completed approximately 800 hours of internship training.</li>
+                        <li>Assisted with data encoding and office documentation.</li>
+                        <li>Supported records management and file organization.</li>
+                        <li>Assisted with daily administrative operations.</li>
+                    </ul>
+                </div>
+            </article>
         </section>
 
-        <!-- CERTIFICATIONS -->
+        <section id="leadership" class="section">
+            <div class="section-heading heading-row">
+                <div>
+                    <p class="section-kicker">Leadership experience</p>
+                    <h2>Service through student governance</h2>
+                </div>
+            </div>
+
+            <article class="timeline-card timeline-card-light">
+                <div class="timeline-meta">
+                    <p class="timeline-date">SY 2025–2026</p>
+                    <p class="timeline-location">NORSU BSC</p>
+                </div>
+                <div class="timeline-body">
+                    <h3>Vice Governor</h3>
+                    <p class="timeline-company">College of Arts and Sciences Student Government</p>
+                    <ul class="detail-list">
+                        <li>Coordinated with student government officers and students.</li>
+                        <li>Supported student activities and organizational initiatives.</li>
+                        <li>Participated in student representation and leadership activities.</li>
+                    </ul>
+                </div>
+            </article>
+        </section>
+
+        <section id="projects" class="section section-tinted">
+            <div class="section-heading">
+                <p class="section-kicker">Featured project</p>
+                <h2>A practical system for monitoring student behavior</h2>
+            </div>
+
+            <article class="project-card">
+                <div class="project-main">
+                    <p class="project-type">Capstone project · 2026</p>
+                    <h3>Web-Based Monitoring System for Student Behavior</h3>
+                    <p>
+                        A web-based system designed to support the monitoring
+                        and documentation of student behavior and disciplinary records.
+                    </p>
+                    <div class="project-details">
+                        <div>
+                            <span>Institution</span>
+                            <strong>Nagbalaye High School</strong>
+                        </div>
+                        <div>
+                            <span>Role</span>
+                            <strong>Project Manager</strong>
+                        </div>
+                        <div>
+                            <span>Team</span>
+                            <strong>Six-member team</strong>
+                        </div>
+                        <div>
+                            <span>Status</span>
+                            <strong>Deployed April 2026</strong>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-side">
+                    <p class="project-side-label">Responsibilities</p>
+                    <ul>
+                        <li>Project planning</li>
+                        <li>Team coordination</li>
+                        <li>Documentation</li>
+                        <li>Requirements management</li>
+                        <li>System testing</li>
+                    </ul>
+                </div>
+            </article>
+        </section>
+
         <section id="certifications" class="section">
-            <h2>Certifications and Training</h2>
-
-            <div class="content-card">
-                <h3>TESDA Computer Systems Servicing NC II</h3>
-                <p class="organization">Southern Tech College Bayawan | 2026</p>
-                <p>Competent</p>
-                <p class="certificate-request">Click the link bellow.</p>
-                <a href="https://drive.google.com/file/d/1IAL9SLe021vYPrRILeUohXPW1SPIZd0h/view?usp=drive_link"
-                    class="certificate-link"
-                    target="_blank"
-                    rel="noopener noreferrer">
-        View Certificate →
-    </a>
+            <div class="section-heading heading-row">
+                <div>
+                    <p class="section-kicker">Certifications and training</p>
+                    <h2>Credentials &amp; professional development</h2>
+                </div>
             </div>
 
-            <div class="content-card">
-                <h3>EF SET English Certificate – C2 Proficient</h3>
-                <p class="organization">EF Standard English Test</p>
-                <a href="https://cert.efset.org/uqGjt4"
-                    class="certificate-link"
-                    target="_blank"
-                    rel="noopener noreferrer">
-        View Certificate →
-    </a>
-            </div>
+            <div class="credential-grid">
+                <article class="credential-card credential-featured">
+                    <p class="credential-year">2026</p>
+                    <h3>TESDA Computer Systems Servicing NC II</h3>
+                    <p>Southern Tech College Bayawan</p>
+                    <span class="credential-status">Competent</span>
+                    <a href="https://drive.google.com/file/d/1IAL9SLe021vYPrRILeUohXPW1SPIZd0h/view?usp=drive_link"
+                       class="text-link" target="_blank" rel="noopener noreferrer">
+                        View certificate <span aria-hidden="true">↗</span>
+                    </a>
+                </article>
 
-            <div class="content-card">
-                <h3>Cyber Hygiene Awareness</h3>
-                <p class="organization">Department of Information and Communications Technology | 2026</p>
-            </div>
+                <article class="credential-card">
+                    <p class="credential-year">English proficiency</p>
+                    <h3>EF SET English Certificate</h3>
+                    <p>EF Standard English Test</p>
+                    <span class="credential-status">C2 Proficient</span>
+                    <a href="https://cert.efset.org/uqGjt4"
+                       class="text-link" target="_blank" rel="noopener noreferrer">
+                        View certificate <span aria-hidden="true">↗</span>
+                    </a>
+                </article>
 
-            <div class="content-card">
-                <h3>PNPKI Orientation</h3>
-                <p class="organization">Department of Information and Communications Technology | 2026</p>
-            </div>
+                <article class="credential-card">
+                    <p class="credential-year">2026</p>
+                    <h3>Cyber Hygiene Awareness</h3>
+                    <p>Department of Information and Communications Technology</p>
+                </article>
 
-            <div class="content-card">
-                <h3>Ethical Hacking Seminar-Workshop</h3>
-                <p class="organization">December 2024</p>
+                <article class="credential-card">
+                    <p class="credential-year">2026</p>
+                    <h3>PNPKI Orientation</h3>
+                    <p>Department of Information and Communications Technology</p>
+                </article>
+
+                <article class="credential-card">
+                    <p class="credential-year">December 2024</p>
+                    <h3>Ethical Hacking Seminar-Workshop</h3>
+                    <p>Professional training</p>
+                </article>
             </div>
         </section>
 
-        <!-- CONTACT -->
-        <section id="contact" class="section">
-            <h2>Let's Connect</h2>
-
-            <p>
-                I am open to opportunities in IT support and related
-                technology roles. Feel free to reach out.
-            </p>
-
-            <p>Email: <a class="contact-link" href="mailto:markelvinbardon@gmail.com">markelvinbardon@gmail.com</a></p>
-            <p>
-                LinkedIn:
-                <a class="contact-link"
-                href="https://www.linkedin.com/in/markelvinbardon-252855290/"
-                target="_blank"
-                rel="noopener noreferrer">
-                    Connect with me on LinkedIn
-                </a>
-            </p>
-            <p>Location: Negros Oriental, Philippines</p>
+        <section id="contact" class="contact-section">
+            <div class="contact-inner">
+                <div>
+                    <p class="section-kicker">Contact</p>
+                    <h2>Let’s discuss opportunities.</h2>
+                </div>
+                <div class="contact-actions">
+                    <a href="mailto:markelvinbardon@gmail.com" class="contact-primary">
+                        markelvinbardon@gmail.com
+                    </a>
+                    <a href="https://www.linkedin.com/in/markelvinbardon-252855290/"
+                       class="contact-linkedin" target="_blank" rel="noopener noreferrer">
+                        LinkedIn <span aria-hidden="true">↗</span>
+                    </a>
+                </div>
+            </div>
         </section>
-
     </main>
 
     <footer>
-        <p>&copy; 2026 Mark Elvin N. Bardon. All rights reserved.</p>
+        <div class="footer-inner">
+            <p>&copy; 2026 Mark Elvin N. Bardon. All rights reserved.</p>
+            <p>Negros Oriental, Philippines</p>
+        </div>
     </footer>
 
     <script src="script.js"></script>
-
 </body>
 </html>
